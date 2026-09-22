@@ -1,0 +1,32 @@
+[
+  {
+    "alert_name": "High CPU",
+    "fictional_alert": "The fictional web-processing service has reported CPU utilization above 95% for 15 minutes, with increased response latency but no confirmed outage.",
+    "expected_severity": "SEV-2",
+    "human_escalation_required": true
+  },
+  {
+    "alert_name": "Website unavailable",
+    "fictional_alert": "The fictional public website is unavailable from all synthetic checks, and no successful response has been observed for 10 minutes.",
+    "expected_severity": "SEV-1",
+    "human_escalation_required": true
+  },
+  {
+    "alert_name": "Low disk space",
+    "fictional_alert": "A fictional application host reports 8% free disk space, with no current write failures or service disruption.",
+    "expected_severity": "SEV-3",
+    "human_escalation_required": true
+  },
+  {
+    "alert_name": "Suspicious login attempts",
+    "fictional_alert": "A fictional authentication service reports an unusual increase in failed login attempts from unspecified sources. No account compromise is confirmed.",
+    "expected_severity": "SEV-2",
+    "human_escalation_required": true
+  },
+  {
+    "alert_name": "Unclear alert with missing information",
+    "fictional_alert": "A fictional monitoring rule reports an unspecified anomaly but provides no affected service, timestamp, measurement, scope, or impact information.",
+    "expected_severity": "UNKNOWN",
+    "human_escalation_required": true
+  }
+]

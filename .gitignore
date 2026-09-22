@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Generated archives
+*.zip
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+._*
