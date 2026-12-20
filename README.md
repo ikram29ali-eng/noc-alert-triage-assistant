@@ -82,3 +82,7 @@ When escalation is required, the assistant should stop at explanation and incide
 ## Project Status
 
 A working Python implementation and local Tkinter interface are included. The project remains offline, non-production, and advisory-only.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
